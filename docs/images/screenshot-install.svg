@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#101720"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="540" fill="url(#bg2)"/>
+  <text x="120" y="80" fill="#8b95a5" font-size="28" font-weight="600" font-family="-apple-system, 'PingFang SC', sans-serif">Install &amp; run</text>
+
+  <!-- terminal -->
+  <rect x="120" y="120" width="1360" height="300" rx="18" fill="#0d1218" stroke="#2a3441" stroke-width="1.5"/>
+  <circle cx="168" cy="156" r="8" fill="#ef4444"/>
+  <circle cx="196" cy="156" r="8" fill="#f59e0b"/>
+  <circle cx="224" cy="156" r="8" fill="#22c55e"/>
+
+  <text x="168" y="230" fill="#d7dce2" font-size="30">$ dsh plugin --profile web add dsh-mic-dictation</text>
+  <text x="168" y="280" fill="#22c55e" font-size="30">✔ installed</text>
+  <text x="168" y="350" fill="#d7dce2" font-size="30">$ dsh web</text>
+  <text x="168" y="398" fill="#22c55e" font-size="30">✔ http://127.0.0.1:3080</text>
+
+  <!-- note -->
+  <text x="120" y="486" fill="#8b95a5" font-size="26" font-family="-apple-system, 'PingFang SC', sans-serif">刷新页面 → 允许麦克风 → 点击 Full access 左侧的麦克风按钮说话</text>
+</svg>

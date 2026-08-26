@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#101720"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141b24"/>
+      <stop offset="1" stop-color="#10161f"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="540" fill="url(#bg)"/>
+  <text x="120" y="80" fill="#8b95a5" font-size="30" font-weight="600">DeepSeek Harness · Web Composer</text>
+
+  <rect x="120" y="120" width="1360" height="300" rx="26" fill="url(#card)" stroke="#2a3441" stroke-width="1.5"/>
+
+  <!-- text area -->
+  <text x="168" y="220" fill="#7a8494" font-size="30">给智能体发消息…</text>
+
+  <!-- bottom row -->
+  <line x1="150" y1="360" x2="1450" y2="360" stroke="#1f2833" stroke-width="1"/>
+
+  <!-- plus button -->
+  <g>
+    <circle cx="185" cy="410" r="20" fill="#1b232d" stroke="#2a3441"/>
+    <path d="M185 400v20M175 410h20" stroke="#d7dce2" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- mic button -->
+  <g filter="url(#glow)">
+    <circle cx="265" cy="410" r="22" fill="#2a1220" stroke="#ef4444" stroke-width="2"/>
+  </g>
+  <g stroke="#f87171" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <rect x="258" y="398" width="14" height="20" rx="7"/>
+    <path d="M251 409a14 14 0 0 0 28 0M265 422v7M258 429h14"/>
+  </g>
+
+  <!-- full access pill -->
+  <g>
+    <rect x="320" y="390" width="232" height="40" rx="20" fill="#141b24" stroke="#2a3441"/>
+    <path d="M340 402l0 4.5c0 3.2 2.1 5.6 5 5.6s5-2.4 5-5.6l0-4.5" fill="none" stroke="#d7dce2" stroke-width="2"/>
+    <text x="364" y="415" fill="#d7dce2" font-size="20" font-weight="600">Full access</text>
+    <path d="M528 405l6 6 6-6" fill="none" stroke="#8b95a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- plan pill -->
+  <g>
+    <rect x="572" y="390" width="108" height="40" rx="20" fill="#141b24" stroke="#2a3441"/>
+    <circle cx="600" cy="410" r="10" fill="none" stroke="#8b95a5" stroke-width="2"/>
+    <path d="M596 410l3 3 5-5" fill="none" stroke="#8b95a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="620" y="415" fill="#d7dce2" font-size="20">Plan</text>
+  </g>
+
+  <!-- right side: model + send -->
+  <g>
+    <rect x="1160" y="390" width="160" height="40" rx="20" fill="#141b24" stroke="#2a3441"/>
+    <text x="1184" y="415" fill="#d7dce2" font-size="20">deepseek-v4</text>
+    <path d="M1302 405l6 6 6-6" fill="none" stroke="#8b95a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="1390" cy="410" r="26" fill="#2f6feb"/>
+  <path d="M1382 410l7 -8v16z" fill="#ffffff"/>
+  <circle cx="1402" cy="410" r="2.4" fill="#ffffff"/>
+
+  <!-- annotation -->
+  <g>
+    <text x="265" y="300" fill="#f87171" font-size="26" font-weight="700" text-anchor="middle">点这里直接说话</text>
+    <path d="M265 318v42" stroke="#f87171" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/>
+  </g>
+</svg>
