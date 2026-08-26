@@ -1,0 +1,8 @@
+# dsh-mic-dictation bundle patch.
+# Installed as a profile bundle after dsh-web-app, this inserts the client
+# plugin into the web profile's Loader tree. The host half is an empty apply;
+# the browser half ships through exports["./client"] and is discovered from
+# the "dsh.client" manifest in package.json.
+- insert:
+    - id: mic-dictation
+      name: dsh-mic-dictation
