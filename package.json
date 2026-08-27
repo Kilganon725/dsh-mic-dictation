@@ -1,6 +1,6 @@
 {
   "name": "dsh-mic-dictation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DeepSeek Harness client plugin: a microphone dictation button to the left of the Full access control in the web composer.",
   "type": "module",
   "main": "lib/index.js",
