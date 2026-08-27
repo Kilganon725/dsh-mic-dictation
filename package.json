@@ -35,6 +35,21 @@
     "@deepseek-ai/cordis": "^4.0.1"
   },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kilganon725/dsh-mic-dictation.git"
+  },
+  "homepage": "https://github.com/Kilganon725/dsh-mic-dictation#readme",
+  "bugs": {
+    "url": "https://github.com/Kilganon725/dsh-mic-dictation/issues"
+  },
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",
